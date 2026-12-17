@@ -1,0 +1,6 @@
+{
+  "name": "Clearflow",
+  "description": "Personal monthly budget, category spending analytics, recurring subscription calendar, and savings goal tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
